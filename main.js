@@ -12505,7 +12505,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   };
   var COMMITTED = [
     { name: "Abhishek Gupta", detail: "ex-SVP, Honasa Consumer (Mamaearth)" },
-    { name: "O.P. Godara", detail: "Founder, Rysen Group of Schools, IIT D" },
+    { name: "O.P. Godara", detail: "Founder, Rysen Group of Schools, (IIT-D)" },
     { name: "Abhilash Koleti", detail: "AVP Product, slice (IIT-D)" },
     { name: "Tuhin Roy", detail: "Chief of Staff, StreamzAI (IIT-D)" }
   ];
