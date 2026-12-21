@@ -5130,6 +5130,33 @@ body * {
   background: #0a54c8;
   border-color: #0a54c8;
 }
+.zulp-days {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ds-ink-2);
+  margin-top: 2px;
+}
+.zulp-progress {
+  margin: 14px 0 2px;
+}
+.zulp-progress-label {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ds-ink-2);
+  margin: 0 0 8px;
+}
+.zulp-progress-track {
+  height: 4px;
+  background: #e3e9f4;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.zulp-progress-fill {
+  height: 100%;
+  background: var(--zulp-blue);
+  border-radius: 2px;
+}
 @media (min-width: 768px) {
   .zulp-logo {
     width: 112px;
