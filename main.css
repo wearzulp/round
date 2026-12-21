@@ -5190,3 +5190,8 @@ body * {
   }
 }
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
+.zulp-cta .file-button {
+    background: #F2C14E;
+    border-color: #F2C14E;
+    color: #171717;
+}
