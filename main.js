@@ -12460,6 +12460,24 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/photos/card-kritika.jpg
   var card_kritika_default = "./assets/PZHUW3TJ.jpg";
 
+  // src/photos/card-vishvam.jpg
+  var card_vishvam_default = "./assets/parent-vishvam.jpg";
+
+  // src/photos/card-jinarth.jpg
+  var card_jinarth_default = "./assets/parent-jinarth.jpg";
+
+  // src/photos/card-radhya.jpg
+  var card_radhya_default = "./assets/parent-radhya.jpg";
+
+  // src/photos/card-jannat.jpg
+  var card_jannat_default = "./assets/parent-jannat.jpg";
+
+  // src/photos/card-vaidehi.jpg
+  var card_vaidehi_default = "./assets/parent-vaidehi.jpg";
+
+  // src/photos/card-ayaan.jpg
+  var card_ayaan_default = "./assets/parent-ayaan.jpg";
+
   // src/App.tsx
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
   var DECK_URL = "https://drive.google.com/file/d/1SdP3fy30VJavRxsYjW8wxs0xS4X9wE_B/view?usp=drive_link";
@@ -12479,20 +12497,44 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   ];
   var parents = [
     {
+      photo: card_vishvam_default,
+      alt: "A toddler in a Sonic t-shirt and jeans holding a grown-up's hand outdoors, wearing orange ZULP sneakers. Vishvam's mother: Very comfy and cute shoes. I bought it for my son and now he wants to wear this everywhere"
+    },
+    {
       photo: card_jiyana_default,
       alt: "A girl in a neon top and sunglasses wearing teal ZULP sneakers. Jiyana's mother: Excellent shoes for active kids. The fit is perfect, Jiyana is not ready to take them off"
+    },
+    {
+      photo: card_jinarth_default,
+      alt: "A boy in a blue cap and neon tee with arms crossed on a park path, wearing green ZULP sneakers. Jinarth's mother: Soft, lightweight, stretchable and perfect for little runners who are always on the move. No wonder he ran straight to the finish line!"
     },
     {
       photo: card_charvi_default,
       alt: "A girl in a red butterfly top and shorts wearing red ZULP sneakers. Charvi's mother: Soo good n comfortable.. nice vibrant colour"
     },
     {
+      photo: card_radhya_default,
+      alt: "A girl in a denim jacket and striped dress laughing outdoors, wearing teal ZULP sneakers. Radhya's mother: Comfort + cuteness for my little baby"
+    },
+    {
       photo: card_shivaay_default,
       alt: "A boy in sunglasses on a balance bike wearing blue and yellow ZULP sneakers. Shivaay's mother: Stretch, slip on, and go... no drama. Best quality shoes for your little ones"
     },
     {
+      photo: card_jannat_default,
+      alt: "A girl in a white and yellow tee and denim shorts on a playground ride, wearing neon green ZULP sneakers. Jannat's mother: Comfort really makes a difference, she wears ZULP all day long now"
+    },
+    {
       photo: card_kritika_default,
       alt: "A girl in a sun hat and pink tee holding bubbles, wearing blue ZULP sneakers. Kritika's mother: Value for money. Good packing. And loved it. Correct size"
+    },
+    {
+      photo: card_vaidehi_default,
+      alt: "A girl in pigtails and a black long-sleeve tee standing indoors in yellow ZULP sneakers. Vaidehi's father: She's in love with her new pair of ZULP's"
+    },
+    {
+      photo: card_ayaan_default,
+      alt: "A boy in a blue cap and giraffe-print tee standing on a table in turquoise ZULP sneakers. Ayaan's father: Always ready in his new shoes. Seems very comfy"
     }
   ];
   var round = [
