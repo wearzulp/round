@@ -12482,7 +12482,27 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
   var DECK_URL = "https://drive.google.com/file/d/1SdP3fy30VJavRxsYjW8wxs0xS4X9wE_B/view?usp=drive_link";
   var FORM_URL = "";
-  var CLOSING = "31 December 2026";
+  // The closing date lives here only: change this one value to move it. Format yyyy-mm-dd, India time.
+  var CLOSING = "2026-12-31";
+  var RAISE_LAKH = 50;
+  var COMMITTED_LAKH = 20;
+  var IST_OFFSET_MS = 19800000;
+  var DAY_MS = 86400000;
+  var closingDay = null;
+  var closingLabel = "To be set";
+  (() => {
+    var match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(CLOSING || "");
+    if (!match) return;
+    var utc = Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+    closingDay = utc / DAY_MS;
+    closingLabel = new Date(utc).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  })();
+  var daysToClosing = () => {
+    if (closingDay === null) return null;
+    var now = new Date(Date.now() + IST_OFFSET_MS);
+    var today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) / DAY_MS;
+    return closingDay - today;
+  };
   var COMMITTED = [
     { name: "Abhishek Gupta", detail: "ex-SVP, Honasa Consumer (Mamaearth)" },
     { name: "Abhilash Koleti", detail: "AVP Product, slice" },
@@ -12538,12 +12558,36 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }
   ];
   var round = [
-    { label: "Raising", value: "\u20B950 lakh" },
+    { label: "Raising", value: "\u20B9" + RAISE_LAKH + " lakh" },
     { label: "Post-money valuation", value: "\u20B95 crore" },
     { label: "Dilution", value: "10%" },
-    { label: "Committed", value: "\u20B920 lakh" },
-    { label: "Closing date", value: CLOSING || "To be set" }
+    { label: "Committed", value: "\u20B9" + COMMITTED_LAKH + " lakh" }
   ];
+  function RoundFacts() {
+    var [days, setDays] = import_react27.useState(daysToClosing);
+    import_react27.useEffect(() => {
+      var timer = setInterval(() => {
+        setDays((previous) => {
+          var next = daysToClosing();
+          return next === previous ? previous : next;
+        });
+      }, 60000);
+      return () => clearInterval(timer);
+    }, []);
+    var progress = Math.round(COMMITTED_LAKH / RAISE_LAKH * 100);
+    var committedLabel = "\u20B9" + COMMITTED_LAKH + " lakh committed of \u20B9" + RAISE_LAKH + " lakh";
+    var items = [...round, { label: "Closing date", value: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
+      closingLabel,
+      days !== null && days > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "zulp-days", children: days === 1 ? "1 day left" : days + " days left" })
+    ] }) }];
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(et2, { items }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zulp-progress", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zulp-progress-label", children: committedLabel }),
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "zulp-progress-track", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": 100, "aria-valuenow": progress, "aria-valuetext": committedLabel, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "zulp-progress-fill", style: { width: progress + "%" } }) })
+      ] })
+    ] });
+  }
   function Interest() {
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "Interested?", heading: true, children: FORM_URL ? /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(et2, { items: [{ label: "What it asks", value: "Name, phone, and how much you would like to put in (optional)." }] }),
@@ -12572,7 +12616,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "zulp-slider", children: parents.map((item) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { src: item.photo, alt: item.alt, loading: "lazy", decoding: "async" }, item.alt)) }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zo, { children: "Photos and words shared by ZULP parents." })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "The round", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(et2, { items: round }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "The round", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(RoundFacts, {}) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: "Committed so far", heading: true, children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Ho, { children: COMMITTED.map((item) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Bo, { name: item.name, detail: item.detail }, item.name)) }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "zulp-cta", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Eo, { href: DECK_URL, variant: "secondary", children: "View the deck" }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Interest, {}),
