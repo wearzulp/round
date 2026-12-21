@@ -12506,8 +12506,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   var COMMITTED = [
     { name: "Abhishek Gupta", detail: "ex-SVP, Honasa Consumer (Mamaearth)" },
     { name: "O.P. Godara", detail: "Founder, Rysen Group of Schools, IIT D" },
-    { name: "Abhilash Koleti", detail: "AVP Product, slice" },
-    { name: "Tuhin Roy", detail: "Chief of Staff, StreamzAI" }
+    { name: "Abhilash Koleti", detail: "AVP Product, slice (IIT-D)" },
+    { name: "Tuhin Roy", detail: "Chief of Staff, StreamzAI (IIT-D)" }
   ];
   var WHATSAPP_URL = "https://wa.me/918504089647?text=Hi+Siddharth%2C+I%27m+interested+in+the+ZULP+pre-seed+round.";
   var traction = [
