@@ -6345,7 +6345,7 @@
                       for (V2 = l2; null !== V2; ) {
                         var m = V2;
                         switch (m.tag) {
-                          case 0:f
+                          case 0:
                           case 11:
                           case 15:
                             Pj(8, m, f2);
