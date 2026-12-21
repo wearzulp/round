@@ -12576,10 +12576,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
     }, []);
     var progress = Math.round(COMMITTED_LAKH / RAISE_LAKH * 100);
     var committedLabel = "\u20B9" + COMMITTED_LAKH + " lakh committed of \u20B9" + RAISE_LAKH + " lakh";
-    var items = [...round, { label: "Closing date", value: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
-      closingLabel,
-      days !== null && days > 0 && /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "zulp-days", children: days === 1 ? "1 day left" : days + " days left" })
-    ] }) }];
+    var items = round;
     return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(import_jsx_runtime27.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(et2, { items }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zulp-progress", children: [
