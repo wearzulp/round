@@ -12603,7 +12603,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: "zulp-logo", src: zulp_logo_default, alt: "ZULP" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("h1", { className: "zulp-title", children: "Pre-seed round" }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zulp-fact", children: "\u20B950 lakh at \u20B95 crore post-money" }),
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zulp-intro", children: "Thoughtfully Designed Kid's Footwear" })
+        /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "zulp-intro", children: "Shoes Designed Around Little Feet." })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("div", { className: "zulp-bar" }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("img", { className: "zulp-hero", src: line_up_default, alt: "Five ZULP kids sneakers in different colourways on small display podiums" }),
