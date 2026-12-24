@@ -12480,7 +12480,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
 
   // src/App.tsx
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
-  var DECK_URL = "https://drive.google.com/file/d/1cibponuBlJo_OpVex2ol_ragPen4Uj4b/view?usp=drive_link";
+  var DECK_URL = "https://drive.google.com/file/d/1r6DTY6yyk1D_YF0yoLdBpNFR75Y06EvP/view?usp=drive_link";
   var FORM_URL = "";
   // The closing date lives here only: change this one value to move it. Format yyyy-mm-dd, India time.
   var CLOSING = "2026-12-31";
