@@ -12485,7 +12485,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // The closing date lives here only: change this one value to move it. Format yyyy-mm-dd, India time.
   var CLOSING = "2026-12-31";
   var RAISE_LAKH = 50;
-  var COMMITTED_LAKH = 22;
+  var COMMITTED_LAKH = 27;
   var IST_OFFSET_MS = 19800000;
   var DAY_MS = 86400000;
   var closingDay = null;
